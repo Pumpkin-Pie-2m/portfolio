@@ -27,7 +27,7 @@ This portfolio demonstrates the ability to create clean, user-centric web experi
 ## 🛠️ Technologies Used
 
 | Category | Technologies |
-|----------|--------------|
+|:---|:---|
 | **Frontend** | HTML5, CSS3, JavaScript |
 | **Frameworks** | Bootstrap 5 |
 | **Libraries** | Swiper.js, AOS Animation |
@@ -162,11 +162,19 @@ Edit the CSS variables in `css/style.css` or override in the same file:
 
 ## 📄 License
 
-This project is for demonstration purposes.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more details. 
+
+*Note: The personal branding, images, and specific project content remain the intellectual property of Mohammed Othman.*
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+Contributions are what make the open-source community such an amazing place to learn, inspire, and create. If you have a suggestion that would make this better, please fork the repo and create a pull request.
+
+1. **Fork** the Project
+2. **Create** your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. **Commit** your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. **Push** to the Branch (`git push origin feature/AmazingFeature`)
+5. **Open** a Pull Request
 
 ## 📧 Contact
 
