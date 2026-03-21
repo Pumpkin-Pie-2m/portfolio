@@ -171,7 +171,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📧 Contact
 
 - **GitHub:** [pumpkin-pie-2m](https://github.com/pumpkin-pie-2m)
-- **Email:** [your-email@example.com](mailto:your-email@example.com)
+- **Email:** [pumpkin.pie.2m@gmail.com](mailto:pumpkin.pie.2m@gmail.com)
 
 ---
 
